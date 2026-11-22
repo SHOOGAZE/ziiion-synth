@@ -103,7 +103,7 @@ Full walkthrough: the `?` button inside the app.
 ZIIION has a sibling with the same look and feel: a frosted white case, glass controls, a faint circuit board and a single red accent.
 
 - **ZIIION** — the pocket bass synth and step sequencer (this project).
-- **[IRIDESCENT](https://github.com/SHOOGAZE/iridescent-player-)** — an analog-digital CD player for the phone, with a DJ console for tablet and desktop. Load your own audio files and play them on a turntable-style disc with effects.
+- **[IRIDESCENT](https://github.com/SHOOGAZE/iridescent-player-)** — an analog-digital CD player for the phone, tablet and desktop. Load your own audio files and play them on a turntable-style disc with effects.
 
 ## License
 
@@ -115,4 +115,4 @@ MIT © Kirill Kinderhart.
 
 Карманный бас-синтезатор и секвенсор в духе классического кислотного баса: один HTML-файл, работает офлайн, ставится на экран «Домой». Внутри 32 готовых пресета (паттерн + темп + звук), рандом, экспорт WAV и MIDI, встроенная справка на русском и английском (кнопка `?`). Сборка: `python3 build.py`.
 
-Семейство: ZIIION и [IRIDESCENT](https://github.com/SHOOGAZE/iridescent-player-) — аналого-цифровой CD-плеер для телефона с DJ-консолью.
+Семейство: ZIIION и [IRIDESCENT](https://github.com/SHOOGAZE/iridescent-player-) — аналого-цифровой CD-плеер для телефона, планшета и компьютера.
