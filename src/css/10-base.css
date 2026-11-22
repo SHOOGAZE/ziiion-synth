@@ -5,7 +5,7 @@
 html,body{margin:0;height:100%;background:#0b0c0f;overflow:hidden;overscroll-behavior:none;touch-action:none;
   user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;font-family:var(--sans)}
 #desk{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 30%,#1d1f24 0%,#0b0c0e 60%,#040405 100%)}
-#stage{position:absolute;left:0;top:0;width:1000px;height:500px;transform-origin:0 0;will-change:transform}
+#stage{position:absolute;left:0;top:0;width:1000px;height:500px;transform-origin:0 0}
 
 /* body: frosted plastic over a PCB, chrome rim */
 #chassis{position:absolute;inset:0;border-radius:18px;overflow:hidden;background:#d5d9de;
