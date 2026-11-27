@@ -1,8 +1,12 @@
 # ZIIION
 
+**[▶ Open the app](https://shoogaze.github.io/ziiion-synth/)**  ·  works in the browser, installs to the Home Screen
+
+**ZIIION** &nbsp;·&nbsp; [IRIDESCENT](https://github.com/SHOOGAZE/iridescent-player-)
+
 A pocket acid bass-line synthesizer and step sequencer for the phone browser, with a white matte case lying over a faint circuit board, glass knobs, a dot-matrix display and a single muted red accent. One HTML file, no dependencies, works offline as a PWA.
 
-**▶ Live demo: https://shoogaze.github.io/ziiion-synth/**
+Live build: https://shoogaze.github.io/ziiion-synth/
 
 Open it on your phone or computer, tap once to start the audio. Add to Home Screen to use it as an app.
 
@@ -98,12 +102,16 @@ The repository is `SHOOGAZE/ziiion-synth`. Push it, then Settings → Pages → 
 
 Full walkthrough: the `?` button inside the app.
 
-## Family
+## The nano-tech family
 
-ZIIION has a sibling with the same look and feel: a frosted white case, glass controls, a faint circuit board and a single red accent.
+Two single-file instruments in one design language: frosted plastic over a faint circuit board, a dot-matrix display, raised white controls and one muted red accent.
 
-- **ZIIION** — the pocket bass synth and step sequencer (this project).
-- **[IRIDESCENT](https://github.com/SHOOGAZE/iridescent-player-)** — an analog-digital CD player for the phone, tablet and desktop. Load your own audio files and play them on a turntable-style disc with effects.
+| App | What it is | Live |
+|---|---|---|
+| **ZIIION** (this one) | A pocket acid bass-line synth and step sequencer; it defines the look | [open](https://shoogaze.github.io/ziiion-synth/) |
+| [IRIDESCENT](https://github.com/SHOOGAZE/iridescent-player-) | An analog-digital CD player with a jog disc and tempo tools built for a disc | [open](https://shoogaze.github.io/iridescent-player-/) |
+
+IRIDESCENT reuses the ZIIION design system (knobs, buttons, switches, LEDs, PCB traces, 5×7 dot-matrix font). The apps do not exchange data: each one works on its own.
 
 ## License
 
