@@ -95,7 +95,6 @@
   haze();
 
   /* ---------- red accent ---------- */
-  const redsq = el('redsq', chassis, 'left:562px;top:104px');
 
   /* ---------- dot-matrix display ---------- */
   const COLS = 84, ROWS = 32, PITCH = 3, PAD_ = 6;
@@ -243,7 +242,6 @@
         const k = Math.min(1, Math.max(0, (t - d[4] * .8) / .9)), e = 1 - Math.pow(1 - k, 3);
         dot(Math.round(d[2] + (d[0] - d[2]) * e), Math.round(d[3] + (d[1] - d[3]) * e), (.3 + .7 * e) * fade);
       }
-      if (t > 1.5 && !redsq.classList.contains('flash')) { redsq.classList.add('flash'); setTimeout(() => redsq.classList.remove('flash'), 900); }
       requestAnimationFrame(step);
     })(t0);
   }

@@ -29,7 +29,6 @@ html,body{margin:0;height:100%;background:#0b0c0f;overflow:hidden;overscroll-beh
   box-shadow:0 1px 0 rgba(255,255,255,.8),0 2px 3px rgba(0,0,0,.4),inset 0 0 0 1px rgba(0,0,0,.3)}
 .screw::after{content:"";position:absolute;left:2px;right:2px;top:6px;height:2px;border-radius:1px;background:#3d3f46;
   box-shadow:0 1px 0 rgba(255,255,255,.5);transform:rotate(var(--r,0deg))}
-.redsq{position:absolute;width:8px;height:8px;background:var(--red);box-shadow:0 0 6px rgba(200,69,47,.55)}
 
 /* labels: technical mono, with a halo so the board never swallows them */
 .lab{position:absolute;white-space:nowrap;font:600 8.5px/1 var(--mono);letter-spacing:.06em;color:var(--ink);text-transform:uppercase;
